@@ -1,0 +1,3 @@
+Виконай у терміналі в папці проєкту:
+
+npm install react-hook-form @hookform/resolvers sonner
